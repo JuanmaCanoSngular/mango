@@ -123,8 +123,8 @@ src/
 
 ## Stack
 
-- React 18 + TypeScript
-- React Router
+- React 19 + TypeScript
+- React Router 7
 - Webpack + Babel (configuración manual)
 - Vitest + Testing Library
 - ESLint + Prettier
