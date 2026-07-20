@@ -23,6 +23,7 @@ Thumbs.db
 .vscode/
 *.swp
 *.swo
+.eslintcache
 
 # Test coverage
 coverage/

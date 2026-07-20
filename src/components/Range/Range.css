@@ -1,0 +1,109 @@
+.range {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 640px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+}
+
+.range--dragging,
+.range--dragging .range__handle {
+  cursor: grabbing;
+}
+
+.range__label {
+  min-width: 72px;
+  font-size: 18px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.range__label--min {
+  text-align: left;
+}
+
+.range__label--max {
+  text-align: right;
+}
+
+.range__label-button,
+.range__label-input {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: text;
+}
+
+.range__label-button:hover {
+  text-decoration: underline;
+}
+
+.range__label-input {
+  width: 72px;
+  border-bottom: 1px solid #111;
+  outline: none;
+}
+
+.range__track {
+  position: relative;
+  flex: 1;
+  height: 32px;
+  display: flex;
+  align-items: center;
+}
+
+.range__line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #111;
+  border-radius: 999px;
+}
+
+.range__line--active {
+  right: auto;
+  background: #111;
+}
+
+.range__handle {
+  position: absolute;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  border: none;
+  border-radius: 50%;
+  background: #111;
+  transform: translateY(-50%);
+  cursor: grab;
+  transition:
+    width 0.15s ease,
+    height 0.15s ease,
+    margin-left 0.15s ease;
+  padding: 0;
+}
+
+.range__handle:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 3px;
+}
+
+.range__handle--overlap {
+  box-shadow: 0 0 0 1px #fff;
+}
+
+.range__handle--hover,
+.range__handle--dragging {
+  width: 22px;
+  height: 22px;
+  margin-left: -11px;
+}
+
+.range__handle--dragging {
+  cursor: grabbing;
+}
